@@ -1,0 +1,14 @@
+Question,Answer
+1.Find the Category for ProductID PID050.,Toys
+2.What is the Price of ProductName Product_25?,#N/A
+3.Find the SupplierID for ProductID PID086.,SUP02
+4.What is the StockLevel of ProductID PID010?,317
+5.What Category does ProductName Product_45 belong to?,#N/A
+6.Look up the Price for ProductID PID077.,397
+7.Retrieve the SupplierID for ProductName Product_33.,#N/A
+8.What is the StockLevel for ProductName Product_99?,#N/A
+9.Find the ProductName for Category Electronics and Price greater than 500.,"Product_19, Product_24, Product_25, Product_34, Product_39, Product_42, Product_46, Product_56, Product_71, Product_77, Product_82, Product_85, Product_86, Product_87, Product_88, Product_92, Product_95, Product_100"
+10.Get the Category of the row that contains ProductID PID055.,Food
+11.Find the SupplierID for the row with ProductName Product_88.,#N/A
+12.Retrieve the Price for the row that lists Category as Food.,250
+13.What is the StockLevel for the row where SupplierID is SUP11?,#N/A
